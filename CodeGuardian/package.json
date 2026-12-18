@@ -1,14 +1,17 @@
+
 {
   "name": "codeguardian-mern",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "concurrently \"npm run server\" \"npm run client\"",
     "server": "npm --prefix server run dev",
     "client": "npm --prefix client run dev",
     "test": "npm --prefix server test",
-    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
-    "postinstall": "npm --prefix server install && npm --prefix client install"
+    "install:all": "npm install --ignore-scripts && npm --prefix server install && npm --prefix client install"
   },
   "devDependencies": {
     "concurrently": "^9.1.2"
